@@ -1,0 +1,6 @@
+pandas>=3.0
+streamlit>=1.64
+
+# Hanya untuk menjalankan tes
+pytest>=9.0
+scikit-learn>=1.9
